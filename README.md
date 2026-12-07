@@ -4,7 +4,7 @@ Build a small web app that pulls data from the free, public [PokéAPI](https://p
 
 ## Timings
 
-Spend about **3 to 4 hours** on it. It doesn't need to be finished. It's fine to stop and note what you'd do next.
+Spend about **As long or as little as you want** on it. It doesn't need to be finished. It's fine to stop and note what you'd do next.
 
 ## What to build
 
