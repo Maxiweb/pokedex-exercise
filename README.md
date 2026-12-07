@@ -7,8 +7,6 @@ Build a small web app that pulls data from the free, public [PokéAPI](https://p
 ## Timings
 
 - Spend about **3 to 4 hours** on it. We don't expect a finished product. It's fine to stop and tell us what you'd do next.
-- Have it ready to demo by your next interview.
-- In the interview you'll get about **10 minutes to demo it**, then we'll spend about **20 minutes talking through the code** together.
 
 ## What to build
 
