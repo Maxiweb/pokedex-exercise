@@ -64,16 +64,6 @@ Full docs: https://pokeapi.co/docs/v2
 2. Commit as you go. We like seeing how the work developed, so please don't squash it all into one commit.
 3. Email the link to your repository (and the live link, if you deployed it) before your interview.
 
-## What we'll ask about
-
-There are no trick questions. Expect things like:
-
-- Walk us through how the app is structured.
-- How do you fetch the data, and what happens when a request fails?
-- What was the hardest part?
-- What would you do next with more time?
-- How did you use AI, and how did you check what it gave you?
-
 If you get stuck or something in this brief isn't clear, email us. Asking is a good thing.
 
 Good luck, and enjoy it.
