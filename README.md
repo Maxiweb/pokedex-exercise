@@ -1,10 +1,10 @@
-# Pokédex take-home exercise
+# Pokédex exercise
 
-Build a small web app that pulls data from the free, public [PokéAPI](https://pokeapi.co/) and lets someone browse and look up Pokémon. You'll demo it to us and talk us through how you built it.
+Build a small web app that pulls data from the free, public [PokéAPI](https://pokeapi.co/) and lets someone browse and look up Pokémon.
 
 ## Timings
 
-- Spend about **3 to 4 hours** on it. We don't expect a finished product. It's fine to stop and tell us what you'd do next.
+Spend about **3 to 4 hours** on it. It doesn't need to be finished. It's fine to stop and note what you'd do next.
 
 ## What to build
 
@@ -19,7 +19,7 @@ Build a small web app that pulls data from the free, public [PokéAPI](https://p
    - its base stats (HP, Attack, Defense and so on)
 4. **Search.** Type a name, such as `pikachu`, and go straight to that Pokémon. Show a friendly message if it doesn't exist.
 5. **Loading and error states.** Show something sensible while data is loading, and if a request fails.
-6. **Update this README** (or write your own) to say how to install and run your app.
+6. **A README** saying how to install and run your app.
 
 ### Nice to have (pick any, or none)
 
@@ -28,8 +28,8 @@ Build a small web app that pulls data from the free, public [PokéAPI](https://p
 - Avoid fetching the same Pokémon twice (caching)
 - Tests
 - Works well on a phone
-- Deployed somewhere we can open it, such as Vercel, Netlify or GitHub Pages
-- Anything else you think would make it better. Tell us why you chose it.
+- Deployed somewhere it can be opened, such as Vercel, Netlify or GitHub Pages
+- Anything else you think would make it better
 
 ## The API
 
@@ -52,16 +52,12 @@ Full docs: https://pokeapi.co/docs/v2
 
 ## Tech
 
-- We use **React and TypeScript**, so that's our preference. Use any other language or framework if you're more comfortable with it, and tell us why you chose it.
+- **React and TypeScript** preferred. Any other language or framework is fine if you're more comfortable with it.
 - Use any libraries you like.
-- **AI tools are allowed**, and we use them every day. Be ready to explain every line of your code, and tell us where and how you used AI.
+- **AI tools are allowed.** Make sure you understand and can explain every line of your code.
 
 ## How to submit
 
 1. Create your own **public** GitHub repository for your code. Don't open a pull request against this repository.
-2. Commit as you go. We like seeing how the work developed, so please don't squash it all into one commit.
-3. Email the link to your repository (and the live link, if you deployed it) before your interview.
-
-If you get stuck or something in this brief isn't clear, email us. Asking is a good thing.
-
-Good luck, and enjoy it.
+2. Commit as you go rather than in one big commit.
+3. Share the link to your repository (and the live link, if you deployed it).
