@@ -1,7 +1,5 @@
 # Pokédex take-home exercise
 
-Thanks for coming through to the next stage. This exercise is what we'll talk about in your next interview.
-
 Build a small web app that pulls data from the free, public [PokéAPI](https://pokeapi.co/) and lets someone browse and look up Pokémon. You'll demo it to us and talk us through how you built it.
 
 ## Timings
